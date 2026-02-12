@@ -1,0 +1,151 @@
+/************************** BORDER BOX **************************/
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+  
+  /************************** BODY **************************/
+  body {
+    font-family: "TikTok Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  
+  /************************** HEADER **************************/
+  header {
+      padding: 10px 0 10px 10px;
+      display: grid;
+      grid-template-columns: 24px auto 44px;
+      column-gap: 8px;
+      align-items: end;
+      border-bottom: 1px solid  rgba(0,0,0,0.1);
+  }
+  
+  header img {
+      display: block;
+      width: 100%;
+      height: auto;
+      padding-bottom: 5px;
+  }
+  
+  header span {
+      font-size: 1.2rem;
+      color: #323232;
+  }
+  
+  
+  /************************** NAVIGATION **************************/
+  nav {
+      background-color: #f5f5f7;
+      display: none;
+  }
+  
+  nav ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+  }
+  
+  nav a {
+      display: block;
+      font-size: .9rem;
+      font-weight: 300;
+      color: #323232;
+      text-decoration: none;
+      padding: .8rem;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  }
+  
+  nav a:hover {
+      color: #60170b;
+  }
+  
+  nav.show {
+      display: block;
+  }
+  
+  /************************** HAMBURGER NAVIGATION **************************/
+  .hamburger {
+      background: none;
+      border: none;
+      color: #323232;
+      cursor: pointer;
+      font-family: Verdana;
+      font-size: 2rem;
+  }
+  
+  .hamburger::before {
+      content: "\2630";
+  }
+  
+  .hamburger.show::before {
+      content: "\00D7";
+  }
+  
+  
+  
+  
+  /************************** MAIN LAYOUT **************************/
+  h1 {
+      font-size: 1.5rem;
+      color: #3D405B;
+      font-weight: 500;
+      margin-left: 10px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  /************************** SOCIAL MEDIA **************************/
+.social {
+    display: flex;
+    justify-content: center;
+    column-gap: 5px;
+    margin-bottom: 1rem;
+}
+.social img {
+    display: block
+    width:22px;
+    height:22px;
+}
+.social a {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    background-color: rgba(255,255,255,0.5);
+}
+
+.social a:hover {
+    background-color: rgba(255,255,255,0.9);
+}
+
+
+/************************** FOOTER **************************/
+footer {
+    background-color: #232323;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+footer p {
+    margin: .25rem;
+    font-size: .8rem;
+    font-weight: 300;
+}
